@@ -196,15 +196,15 @@
                         showToast(`Pesanan ${completed.customer} dipindahkan ke riwayat.`);
                     }
                     renderDashboardLists();
-                    document.getElementById('logoutBtn').addEventListener('click', () => {
-                    localStorage.removeItem('godry_session');
-                    window.location.href = 'index.html';
-                    });
                 });
             });
         }
-
         renderDashboardLists();
+
+        document.getElementById('logoutBtn').addEventListener('click', () => {
+        localStorage.removeItem('godry_session');
+        window.location.href = 'index.html';
+        });
     </script>
 </body>
 </html>
